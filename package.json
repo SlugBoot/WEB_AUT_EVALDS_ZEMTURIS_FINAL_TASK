@@ -1,0 +1,23 @@
+{
+  "name": "web_aut_evalds_zemturis_final_task",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/SlugBoot/WEB_AUT_EVALDS_ZEMTURIS_FINAL_TASK#readme",
+  "bugs": {
+    "url": "https://github.com/SlugBoot/WEB_AUT_EVALDS_ZEMTURIS_FINAL_TASK/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SlugBoot/WEB_AUT_EVALDS_ZEMTURIS_FINAL_TASK.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
